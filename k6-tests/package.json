@@ -1,0 +1,16 @@
+{
+    "name": "k6-tests",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Performance and load tests for rate limiter service using k6",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "test:basic": "k6 run scenarios/load-balancer-basic.js",
+        "test:rate-limit:burst": "k6 run scenarios/rate-limit-burst.js",
+        "test:rate-limit:sustained": "k6 run scenarios/rate-limit-sustained.js",
+        "test:rate-limit:token-bucket": "k6 run scenarios/token-bucket-behavior.js",
+        "test:load:throughput": "k6 run scenarios/load-throughput.js",
+        "test:load:latency": "k6 run scenarios/load-latency.js",
+        "test:load:concurrency": "k6 run scenarios/load-concurrency.js"
+    }
+}

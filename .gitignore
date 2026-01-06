@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Package manager locks (keep root, ignore workspace locks)
+rate-limiter-service/package-lock.json
+k6-tests/package-lock.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+**/tmp/
+
+# k6 test reports
+k6-tests/reports/json/*.json
+k6-tests/reports/html/*.html

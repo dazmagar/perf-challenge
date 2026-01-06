@@ -1,0 +1,25 @@
+{
+    "name": "rate-limiter",
+    "version": "0.1.0",
+    "private": true,
+    "dependencies": {
+        "express": "^4.18.2"
+    },
+    "devDependencies": {
+        "chai": "^4.3.0",
+        "http-server": "^14.0.0",
+        "mocha": "^9.2.2",
+        "nodemon": "^2.0.18",
+        "supertest": "^6.3.3"
+    },
+    "scripts": {
+        "test:dev:win": "powershell -ExecutionPolicy Bypass -Command \"./main.ps1 test:dev\"",
+        "test:dev:linux": "bash main.sh test:dev",
+        "test:count-server:win": "powershell -ExecutionPolicy Bypass -Command \"./main.ps1 test:count-server\"",
+        "test:count-server:linux": "bash main.sh test:count-server",
+        "test:client-proxy:win": "powershell -ExecutionPolicy Bypass -Command \"./main.ps1 test:client-proxy\"",
+        "test:client-proxy:linux": "bash main.sh test:client-proxy",
+        "test:lb:win": "powershell -ExecutionPolicy Bypass -Command \"./main.ps1 test:lb\"",
+        "test:lb:linux": "bash main.sh test:lb"
+    }
+}

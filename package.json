@@ -1,0 +1,32 @@
+{
+    "name": "perf-challenge",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Performance Challenge - Rate Limiter Service and Performance Tests",
+    "engines": {
+        "node": ">=16.0.0",
+        "npm": ">=8.0.0"
+    },
+    "workspaces": [
+        "rate-limiter-service",
+        "k6-tests"
+    ],
+    "devDependencies": {
+        "cross-env": "^7.0.3",
+        "eslint": "^8.57.1",
+        "eslint-config-prettier": "^9.1.2",
+        "eslint-plugin-import": "^2.32.0",
+        "eslint-plugin-prettier": "^5.5.4",
+        "prettier": "^3.6.2"
+    },
+    "scripts": {
+        "lint": "node scripts/lint-all.js",
+        "lint:fix": "node scripts/lint-all.js --fix",
+        "format": "node scripts/format-all.js",
+        "format:check": "node scripts/format-all.js --check",
+        "quality:check": "npm run format:check && npm run lint",
+        "quality:fix": "npm run format && npm run lint:fix",
+        "start:infra:lb": "cross-env PROXY_COUNT=3 ENABLE_LB=true ENABLE_RESET=true node scripts/start-infrastructure.js",
+        "start:infra:no-lb": "cross-env PROXY_COUNT=3 ENABLE_LB=false node scripts/start-infrastructure.js"
+    }
+}
